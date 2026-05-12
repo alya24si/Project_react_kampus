@@ -2,17 +2,16 @@ import { FaHome, FaClipboardList, FaFileAlt } from "react-icons/fa";
 import { NavLink } from "react-router-dom";
 import { FaExclamationTriangle } from "react-icons/fa";
 const Sidebar = () => {
-
   const menuClass = ({ isActive }) =>
     `flex cursor-pointer items-center rounded-xl p-4 space-x-2
-    ${isActive
-      ? "text-hijau bg-green-200 font-extrabold"
-      : "text-gray-600 hover:text-hijau hover:bg-green-200 hover:font-extrabold"
+    ${
+      isActive
+        ? "text-hijau bg-green-200 font-extrabold"
+        : "text-gray-600 hover:text-hijau hover:bg-green-200 hover:font-extrabold"
     }`;
 
   return (
     <div className="w-64 bg-white min-h-screen shadow p-4">
-
       {/* LOGO */}
       <div className="mb-6">
         <h1 className="text-3xl font-bold">
@@ -23,7 +22,6 @@ const Sidebar = () => {
 
       {/* MENU */}
       <ul className="space-y-4">
-
         <li>
           <NavLink to="/" className={menuClass}>
             <FaHome /> Dashboard
@@ -33,6 +31,12 @@ const Sidebar = () => {
         <li>
           <NavLink to="/orders" className={menuClass}>
             <FaClipboardList /> Orders
+          </NavLink>
+        </li>
+
+        <li>
+          <NavLink to="/Produk" className={menuClass}>
+            <FaFileAlt /> Produk
           </NavLink>
         </li>
 
@@ -59,7 +63,6 @@ const Sidebar = () => {
             <FaExclamationTriangle /> Error 403
           </NavLink>
         </li>
-
       </ul>
 
       {/* CARD */}
@@ -71,7 +74,6 @@ const Sidebar = () => {
           + Add Menu
         </button>
       </div>
-
     </div>
   );
 };
