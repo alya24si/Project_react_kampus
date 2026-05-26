@@ -30,6 +30,8 @@ function App() {
   const Produk = React.lazy(() => import("./pages/Produk"));
   const ProductDetail = React.lazy(() => import("./pages/ProductDetail"));
   const Components = React.lazy(() => import("./pages/Components"));
+  const FiturXyz = React.lazy(() => import("./pages/FiturXyz"));
+
   // const [count, setCount] = useState(0);
 
   return (
@@ -43,6 +45,7 @@ function App() {
           <Route path="/products/:id" element={<ProductDetail />} />
           <Route path="/customers/:id" element={<CustomerDetail />} />
           <Route path="/components" element={<Components />} />
+          <Route path="/fitur-xyz" element={<FiturXyz />} />
 
           <Route
             path="/error-400"

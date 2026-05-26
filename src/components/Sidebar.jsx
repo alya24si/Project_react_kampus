@@ -55,6 +55,12 @@ const Sidebar = () => {
           </NavLink>
         </li>
 
+         <li>
+          <NavLink to="/fitur-xyz" className={menuClass}>
+            <FaFileAlt /> Fitur XYZ
+          </NavLink>
+        </li>
+
         <li>
           <NavLink to="/error-400" className={menuClass}>
             <FaExclamationTriangle /> Error 400
