@@ -15,6 +15,7 @@ import { Suspense } from "react";
 import Loading from "./components/Loading";
 import React from "react";
 import CustomerDetail from "./pages/CustomerDetail";
+import Note from "./pages/Note";
 
 function App() {
   const Dashboard = React.lazy(() => import("./pages/Dashboard"));
@@ -46,6 +47,7 @@ function App() {
           <Route path="/customers/:id" element={<CustomerDetail />} />
           <Route path="/components" element={<Components />} />
           <Route path="/fitur-xyz" element={<FiturXyz />} />
+          <Route path="/note" element={<Note />} />
 
           <Route
             path="/error-400"

@@ -1,3 +1,4 @@
+import { CgNotes } from "react-icons/cg"; 
 import { CgComponents } from "react-icons/cg";
 import { FaHome, FaClipboardList, FaFileAlt } from "react-icons/fa";
 import { NavLink } from "react-router-dom";
@@ -58,6 +59,12 @@ const Sidebar = () => {
          <li>
           <NavLink to="/fitur-xyz" className={menuClass}>
             <FaFileAlt /> Fitur XYZ
+          </NavLink>
+        </li>
+
+        <li>
+          <NavLink to="/note" className={menuClass}>
+            <CgNotes /> Note
           </NavLink>
         </li>
 
